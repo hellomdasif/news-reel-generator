@@ -1,0 +1,50 @@
+{
+  "newsapi": {
+    "api_key": "f246f21b26cc44c9815a882da72247fa",
+    "country": "in",
+    "categories": {
+      "entertainment": 0.4,
+      "sports": 0.3,
+      "technology": 0.2,
+      "general": 0.1
+    },
+    "page_size": 50,
+    "days_back": 2
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "duration": 8,
+    "fps": 30,
+    "zoom_intensity": 1.1
+  },
+  "branding": {
+    "logo_path": "assets/logo.png",
+    "watermark_position": "bottom_right",
+    "brand_name": "DailyViralNews",
+    "show_source": false
+  },
+  "styling": {
+    "headline_font_size": 80,
+    "description_font_size": 50,
+    "source_font_size": 35,
+    "text_color": [255, 255, 255],
+    "gradient_colors": [
+      [[255, 59, 48], [255, 149, 0]],
+      [[88, 86, 214], [52, 199, 89]],
+      [[255, 45, 85], [255, 204, 0]],
+      [[30, 144, 255], [138, 43, 226]],
+      [[255, 105, 180], [255, 140, 0]]
+    ]
+  },
+  "output": {
+    "folder": "output",
+    "video_format": "mp4",
+    "json_output": true
+  },
+  "music": {
+    "enabled": false,
+    "path": "assets/background.mp3",
+    "volume": 0.3
+  }
+}
